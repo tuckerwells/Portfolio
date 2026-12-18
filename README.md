@@ -1,6 +1,6 @@
 # Tucker Wells — Engineering Portfolio Code
 
-Code for projects in my portfolio. I'm a Mechanical Engineering student at UCLA.
+Code for projects in my portfolio. Mechanical Engineering - UCLA.
 
 | Folder | Project | Language |
 |---|---|---|
