@@ -1,5 +1,6 @@
 # Tucker Wells — Engineering Portfolio Code
-# Mechanical Engineering | UCLA Saumeuli School of Engineering
+
+Mechanical Engineering | UCLA Saumeuli School of Engineering
 
 | Folder | Project | Language |
 |---|---|---|
